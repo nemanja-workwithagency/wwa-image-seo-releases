@@ -1,0 +1,1 @@
+# wwa-image-seo-releases
